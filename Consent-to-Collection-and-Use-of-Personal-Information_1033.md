@@ -27,5 +27,3 @@ You have the right to refuse the consent to collection and use of personal infor
 
 5. CrucialTrak, INC. biometric information protection policy 
 The biometric information you provide is encrypted and stored immediately in stage of the collection and never provided to third parties.
-
-I have read and understand all the details and agree to the collection and use of your personal information according to the consent.
