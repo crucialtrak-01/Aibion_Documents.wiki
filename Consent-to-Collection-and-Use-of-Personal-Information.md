@@ -1,0 +1,5 @@
+### Consent to Collection and Use of Personal Information (Chinese/Trad)
+### Consent to Collection and Use of Personal Information (Chisese/Simp)
+### Consent to Collection and Use of Personal Information (English)
+### Consent to Collection and Use of Personal Information (Japanese)
+### Consent to Collection and Use of Personal Information (Korean)
