@@ -3,7 +3,9 @@ Consent to Collection and Use of Personal Information
 CrucialTrak, INC. collects your biometric information in accordance with relevant national statutes, such as the Personal Information Protection Act. you must read the following carefully and decide whether to agree.
 
 1. Collection and purpose of use of personal information
+
 A. Personal information we collect
+
 1)	BACS (Biometric Access Control System) terminals integrated management application
 CruAMS	BACS (Biometric Access Control System) terminals integrated management application
 	Name, Employee number, Branch, Department, Tile, Authority, Phone, Email, Address, Profile image , Biometric information (face, fingerprint, palm-vein, and Iris), Card number, QR code, Temperature
