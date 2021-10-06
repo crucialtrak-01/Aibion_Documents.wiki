@@ -3,7 +3,9 @@
 CrucialTrak，INC.會根據相關的國際法規《個人信息保護法》來收集您的生物識別資訊。您必須仔細閱讀以下內容並决定是否同意。
 
 1. 個人資訊收集使用的目的 ·
+
 A. 收集的個人資訊是
+
 1)	BACS (Biometric Access Control System)終端機的綜合管理應用程式
 CruAMS	BACS (Biometric Access Control System)終端機的綜合管理應用程式
 	姓名, 員工號, 分支機搆, 部門, 職稱, 許可權, 電話號碼, 郵箱, 地址, 頭像, 生物特徵資訊(人臉，指紋，掌靜脈，紅魔), 卡號, 二維碼, 溫度
